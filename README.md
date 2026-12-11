@@ -1,5 +1,5 @@
 #### Anki Miner
-- [Anki Miner](https://github.com/0xzerolight/anki_miner): Automated vocabulary mining from media. ★ 150
+- [Anki Miner](https://github.com/0xzerolight/anki_miner): Automated vocabulary mining from media. ★ 151
 - [Anki Miner Android](https://github.com/0xzerolight/anki_miner_android): Automated vocabulary mining from media on Android. ★ 14
 - [Anki Miner Note](https://github.com/0xzerolight/anki_miner_note): Multilingual Anki note type for Anki Miner. ★ 7
 - [Anki Miner Game](https://github.com/0xzerolight/anki_miner_game): Record game sessions through OBS with subtitles for mining in Anki Miner. ★ 4
