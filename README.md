@@ -15,3 +15,6 @@
 
 #### KDE Plasma
 - [Worldline](https://github.com/0xzerolight/worldline): Nixie-tube divergence meter widget for KDE Plasma 6. ★ 2
+
+#### Games
+- [Fieldsworn](https://0xzerolight.itch.io/fieldsworn): Procedurally generated medieval sandbox game.
