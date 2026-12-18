@@ -8,6 +8,7 @@
 #### Self-hosted
 - [Topic Watch](https://github.com/0xzerolight/topic_watch): Self-hosted news monitor with LLM-powered novelty detection. ★ 18
 - [Watchpost](https://github.com/0xzerolight/watchpost): Self-hosted GitHub repo analytics with permanent history and notes. ★ 1
+- [Tabster](https://github.com/0xzerolight/tabster): Self-hosted guitar tab library, player, and editor. ★ 1
 
 #### Language learning
 - [Început](https://github.com/0xzerolight/inceput): Început is a modern Romanian core vocabulary Anki deck. ★ 3
