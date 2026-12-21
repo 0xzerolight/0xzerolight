@@ -1,5 +1,5 @@
 #### Anki Miner
-- [Anki Miner](https://github.com/0xzerolight/anki_miner): Automated vocabulary mining from media. ★ 155
+- [Anki Miner](https://github.com/0xzerolight/anki_miner): Automated vocabulary mining from media. ★ 156
 - [Anki Miner Android](https://github.com/0xzerolight/anki_miner_android): Automated vocabulary mining from media on Android. ★ 14
 - [Anki Miner Note](https://github.com/0xzerolight/anki_miner_note): Multilingual Anki note type for Anki Miner. ★ 7
 - [Anki Miner Game](https://github.com/0xzerolight/anki_miner_game): Record game sessions through OBS with subtitles for mining in Anki Miner. ★ 4
@@ -12,7 +12,7 @@
 
 #### Language learning
 - [Început](https://github.com/0xzerolight/inceput): Început is a modern Romanian core vocabulary Anki deck. ★ 3
-- [monosashi](https://github.com/0xzerolight/monosashi): A measurement tool for Japanese tokenizers. ★ 3
+- [monosashi](https://github.com/0xzerolight/monosashi): A measurement tool for Japanese tokenizers. ★ 4
 
 #### KDE Plasma
 - [Worldline](https://github.com/0xzerolight/worldline): Nixie-tube divergence meter widget for KDE Plasma 6. ★ 2
