@@ -14,8 +14,9 @@
 - [Început](https://github.com/0xzerolight/inceput): Modern Romanian core vocabulary Anki deck. ★ 3
 - [monosashi](https://github.com/0xzerolight/monosashi): A measurement tool for Japanese tokenizers. ★ 4
 
-#### KDE Plasma
+#### Linux desktop
 - [Worldline](https://github.com/0xzerolight/worldline): Nixie-tube divergence meter widget for KDE Plasma 6. ★ 2
+- [testrice](https://github.com/0xzerolight/testrice): Try any Linux rice in a virtual machine, without touching your own. ★ 1
 
 #### Games
 - [Fieldsworn](https://0xzerolight.itch.io/fieldsworn): Procedurally generated medieval sandbox game.
