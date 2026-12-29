@@ -11,7 +11,7 @@
 - [Tabster](https://github.com/0xzerolight/tabster): Self-hosted guitar tab library, player, and editor. ★ 1
 
 #### Language learning
-- [Început](https://github.com/0xzerolight/inceput): Început is a modern Romanian core vocabulary Anki deck. ★ 3
+- [Început](https://github.com/0xzerolight/inceput): Modern Romanian core vocabulary Anki deck. ★ 3
 - [monosashi](https://github.com/0xzerolight/monosashi): A measurement tool for Japanese tokenizers. ★ 4
 
 #### KDE Plasma
