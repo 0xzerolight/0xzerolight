@@ -16,7 +16,7 @@
 
 #### Linux desktop
 - [Worldline](https://github.com/0xzerolight/worldline): Nixie-tube divergence meter widget for KDE Plasma 6. ★ 2
-- [testrice](https://github.com/0xzerolight/testrice): Try any Linux rice in a virtual machine, without touching your own. ★ 2
+- [testrice](https://github.com/0xzerolight/testrice): Try any Linux rice in a virtual machine, without touching your own. ★ 34
 
 #### Games
 - [Fieldsworn](https://0xzerolight.itch.io/fieldsworn): Procedurally generated medieval sandbox game.
